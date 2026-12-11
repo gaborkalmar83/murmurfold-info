@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmurfold: Offline AI Chat for Android, Voice and Text</title>
+<meta name="description" content="Chat with an AI model that runs on your own Android phone or tablet. Type or talk, works offline after one model download. No account, no ads.">
+<link rel="canonical" href="https://murmurfold.kalmarium.com/">
+<meta name="theme-color" content="#0E4F57">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Murmurfold">
+<meta property="og:title" content="Murmurfold: Offline AI Chat for Android">
+<meta property="og:description" content="An AI model that runs on your own phone or tablet. Type or talk, works offline after one model download. No account, no ads.">
+<meta property="og:url" content="https://murmurfold.kalmarium.com/">
+<meta property="og:image" content="https://murmurfold.kalmarium.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paper-craft illustration of a foldable phone and a tablet with a glowing voice orb between them, and the words Murmurfold, Offline AI chat for Android.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Murmurfold: Offline AI Chat for Android">
+<meta name="twitter:description" content="An AI model that runs on your own phone or tablet. Type or talk, works offline after one model download.">
+<meta name="twitter:image" content="https://murmurfold.kalmarium.com/og-image.jpg">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://murmurfold.kalmarium.com/#app",
+   "name": "Murmurfold",
+   "alternateName": "Murmurfold: Offline AI voice chat",
+   "description": "Offline AI chat for Android. A Qwen3 language model runs on the phone or tablet through llama.cpp: type or talk, hands-free voice mode, skills and on-device tools, five themes, layouts for foldables and tablets. Free, no ads, no account.",
+   "applicationCategory": "ProductivityApplication",
+   "operatingSystem": "Android 8.0 or newer",
+   "featureList": [
+    "Language model runs on the device through llama.cpp, no connection needed after the model download",
+    "Type mode with streamed answers, stop, new answer, copy and read aloud",
+    "Voice input and hands-free voice mode with spoken answers",
+    "Skills: General, Quick facts and maths, Translator, Tutor, Voice companion, Writing helper, plus your own",
+    "On-device tools: clock, calculator, unit converter, timers and notes",
+    "In-app download of Qwen3 models from Hugging Face, resumable and fingerprint checked, or import a GGUF file",
+    "Two-pane layout on foldables and tablets, tabletop layout when half folded",
+    "Five themes: Daylight, Midnight, Moss, Ember and Tide"
+   ],
+   "url": "https://murmurfold.kalmarium.com/",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.murmurfold&referrer=utm_source%3Dwebsite%26utm_medium%3Dhero",
+   "image": "https://murmurfold.kalmarium.com/img/icon-192.png",
+   "screenshot": [
+    "https://murmurfold.kalmarium.com/img/shot-1.webp",
+    "https://murmurfold.kalmarium.com/img/shot-2.webp",
+    "https://murmurfold.kalmarium.com/img/shot-3.webp",
+    "https://murmurfold.kalmarium.com/img/shot-4.webp"
+   ],
+   "inLanguage": "en",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "description": "Free. No ads, no in-app purchases, no subscription."
+   },
+   "publisher": {
+    "@id": "https://apps.kalmarium.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Murmurfold really work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, once a model is on your device. The model is downloaded once inside the app (or imported from a file), and after that chatting, voice mode and the built-in tools work without a connection. Voice input works offline only if your device offers on-device speech recognition for your language."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which models does it use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Qwen3 models from the Qwen team, in GGUF files converted by Unsloth, under the Apache License 2.0. They are separate downloads from Hugging Face, made inside the app when you choose a model. You can also import your own GGUF file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does my phone need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android 8.0 or newer and enough free memory and storage for the model you pick. The smallest model is about 400 MB and is recommended from about 2 GB of RAM; larger models need much more. The app marks the models that are too large for your device. Speed depends on your device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my chats sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Chats, skills and notes stay on your device and are excluded from Android backup. The app uses the internet only to download the models you choose. Voice input uses your device's speech service; if your device cannot recognise speech on the device, the app asks before it uses the system recogniser, which may send audio to that service's provider."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the answers be wrong?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Answers come from a language model and can be wrong, incomplete or out of date, and small models make more mistakes. Every answer is labelled as AI-generated and has a Report this answer action that opens an email to us."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Murmurfold related to TensorFold or ThinkOffApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Murmurfold is an independent app by Kalmarium Services, written from scratch for Android. It is not affiliated with ThinkOffApp, TensorFold or the makers of the models."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://apps.kalmarium.com/#org",
+   "name": "Kalmarium Services",
+   "legalName": "Kalmarium Services B.V.",
+   "alternateName": [
+    "Kalmarium",
+    "Kalmarium Apps"
+   ],
+   "url": "https://apps.kalmarium.com/",
+   "logo": "https://apps.kalmarium.com/brand/dev-icon-512.png",
+   "email": "kalmariumservices@gmail.com",
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=Kalmarium+Services",
+    "https://www.youtube.com/@kalmariumservices",
+    "https://kalmarium.com"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://murmurfold.kalmarium.com/#website",
+   "name": "Murmurfold",
+   "url": "https://murmurfold.kalmarium.com/",
+   "publisher": {
+    "@id": "https://apps.kalmarium.com/#org"
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --teal:#0E4F57; --teal-2:#09343A; --amber:#F2A93B; --ember:#B9502A; --cream:#FBF3E6; --cream-2:#F3E7D4;
+  --ink:#182426; --card:#FFFFFF; --line:#EAD9BF; --muted:#4A5B5D; --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --cream:#11201F; --cream-2:#172A29; --ink:#ECE4D6; --card:#1C302F; --line:#2C4442; --muted:#B5C2BF; --teal:#0B3F45; }
+  a{color:#F5C26B}
+  section h2,.card h3,summary{color:#F5C26B !important}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1060px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--cream);padding:8px 12px;z-index:10}
+.skip:focus{left:8px;top:8px}
+header.top{background:var(--teal);color:#FBF3E6}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brandwrap{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.brand{display:flex;align-items:center;gap:10px;color:#FBF3E6;text-decoration:none;font-weight:700;font-size:1.1rem}
+.brand img{border-radius:10px}
+.byline{color:#FBF3E6;font-size:.88rem;font-weight:600;opacity:.92;text-decoration:none}
+.byline:hover{text-decoration:underline}
+nav ul{list-style:none;margin:0;padding:0;display:none;gap:18px}
+nav a{color:#FBF3E6;text-decoration:none;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+@media(min-width:720px){nav ul{display:flex}}
+.hero{background:var(--teal);color:#FBF3E6;padding:28px 0 0}
+.hero .wrap{display:grid;gap:24px}
+.hero h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.12;margin:0 0 12px;letter-spacing:-.01em}
+.hero p.lead{font-size:1.15rem;margin:0 0 20px;max-width:34em}
+.hero-img{border-radius:var(--radius) var(--radius) 0 0;width:100%}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1fr 1.05fr;align-items:end}.hero-copy{padding-bottom:40px}}
+.soon{display:inline-block;background:var(--amber);color:#182426;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none;min-height:48px}
+.soon:hover{background:#FFC25A;color:#182426}
+.note{font-size:.92rem;margin:12px 0 0;opacity:.95}
+section{padding:44px 0}
+section h2{font-size:clamp(1.5rem,4.5vw,2.1rem);line-height:1.2;margin:0 0 8px;color:var(--teal)}
+section h2::after{content:"";display:block;width:56px;height:5px;background:var(--amber);border-radius:3px;margin-top:10px}
+.intro{max-width:44em;margin:12px 0 24px}
+.alt{background:var(--cream-2)}
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border-radius:var(--radius);padding:20px;border:1px solid var(--line)}
+.card h3{margin:0 0 6px;font-size:1.1rem;color:var(--teal)}
+.card p{margin:0}
+ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.ticks li{padding-left:30px;position:relative}
+ul.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:14px;height:8px;border-left:3px solid var(--ember);border-bottom:3px solid var(--ember);transform:rotate(-45deg)}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 16px;margin:0 -16px;-webkit-overflow-scrolling:touch}
+.gallery figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
+.gallery figure.p{width:220px}
+.gallery figure.t{width:440px}
+.gallery img{border-radius:16px;border:2px solid var(--line)}
+.gallery figcaption{font-size:.9rem;margin-top:8px;line-height:1.35}
+table{border-collapse:collapse;width:100%;font-size:.97rem;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--teal);color:#FBF3E6}
+.tablewrap{overflow-x:auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700;color:var(--teal);padding:12px 0}
+details p{margin:0 0 14px}
+footer{background:#182426;color:#FBF3E6;padding:32px 0;font-size:.93rem}
+footer a{color:#F5C26B}
+footer p{margin:0 0 10px}
+footer .more{margin:0 0 20px}
+footer .more h2{font-size:1.1rem;line-height:1.3;margin:0 0 8px;color:#FBF3E6}
+footer .more ul{margin:0;padding-left:20px}
+footer .more li{margin:0 0 4px}
+@media(min-width:640px){footer .more ul{columns:2;column-gap:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script defer src="https://overwatch.kalmarium.com/h.js" data-app="murmurfold"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brandwrap">
+      <a class="brand" href="/"><img src="img/icon-192.png" width="40" height="40" alt="Murmurfold app icon: a folded paper speech bubble with amber sound marks on teal"><span>Murmurfold</span></a>
+      <a class="byline" href="https://apps.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=byline">By Kalmarium Services</a>
+    </div>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#models">Models</a></li>
+        <li><a href="#screens">Screens</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Murmurfold: offline AI chat for Android</h1>
+      <p class="lead">An AI model that runs on your own phone or tablet. Type or talk, and get answers without a connection once the model is downloaded. Your chats are never uploaded.</p>
+      <a class="soon" href="https://play.google.com/store/apps/details?id=com.kalmarium.murmurfold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" rel="noopener">Coming soon to Google Play</a>
+      <p class="note">Free. No ads, no account, no in-app purchases. Android 8.0 or newer.</p>
+    </div>
+    <img class="hero-img" src="img/hero.webp" width="1200" height="800" alt="Paper-craft illustration of a foldable phone and a tablet on a green paper landscape, with a glowing teal voice orb between them." fetchpriority="high">
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>What it does</h2>
+    <p class="intro">Murmurfold runs a Qwen3 language model on your device through llama.cpp. Everything below works on the device itself.</p>
+    <div class="grid c2">
+      <ul class="ticks">
+        <li><b>Type mode.</b> Answers appear word by word. Stop, ask for a new answer, copy or have it read aloud.</li>
+        <li><b>Voice mode.</b> Tap the microphone and speak. Hands-free voice mode listens, thinks, speaks and listens again.</li>
+        <li><b>Skills.</b> General, Quick facts and maths, Translator, Tutor, Voice companion and Writing helper, plus skills you write.</li>
+      </ul>
+      <ul class="ticks">
+        <li><b>On-device tools.</b> Clock, calculator, unit converter, timers and notes. They never leave the app.</li>
+        <li><b>Made for foldables and tablets.</b> History beside the chat on large screens, a tabletop layout when half folded, no restart when you fold or unfold.</li>
+        <li><b>Five themes.</b> Daylight, Midnight, Moss, Ember and Tide.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="models" class="alt">
+  <div class="wrap">
+    <h2>Pick a model that fits your device</h2>
+    <p class="intro">Models are separate downloads of Qwen3 (Apache License 2.0) from Hugging Face, made inside the app. Downloads resume after an interruption and are checked against a fixed fingerprint. You can also import a GGUF file.</p>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Model</th><th>Download</th><th>Good for</th></tr></thead>
+      <tbody>
+        <tr><td>Qwen3 0.6B</td><td>about 400 MB</td><td>Devices with about 2 GB of RAM or more. Fastest, makes the most mistakes.</td></tr>
+        <tr><td>Qwen3 1.7B</td><td>about 1.1 GB</td><td>Devices with about 4 GB of RAM or more.</td></tr>
+        <tr><td>Qwen3 4B Instruct 2507</td><td>about 2.5 GB</td><td>Devices with about 6 GB of RAM or more.</td></tr>
+        <tr><td>Qwen3 30B A3B Instruct 2507</td><td>13 to 19 GB</td><td>Experimental: about 16 to 24 GB of RAM recommended, plus the storage.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">The app marks the models that are too large for your device. Speed and quality depend on your device.</p>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <h2>See it</h2>
+    <p class="intro">Real screenshots from the app on Android emulators. Swipe through.</p>
+    <div class="gallery" role="list" tabindex="0" aria-label="App screenshots">
+      <figure role="listitem" class="t"><img src="img/shot-1.webp" width="440" height="367" loading="lazy" alt="Unfolded foldable: conversation history on the left, a streamed AI answer on the right"><figcaption>History beside the chat when unfolded</figcaption></figure>
+      <figure role="listitem" class="t"><img src="img/shot-2.webp" width="440" height="367" loading="lazy" alt="Chat where the calculator tool worked out 17 multiplied by 23 equals 391"><figcaption>Built-in tools, no internet</figcaption></figure>
+      <figure role="listitem" class="t"><img src="img/shot-3.webp" width="440" height="275" loading="lazy" alt="Tablet voice mode with a glowing orb and the word Speaking while the answer is read aloud"><figcaption>Hands-free voice mode</figcaption></figure>
+      <figure role="listitem" class="t"><img src="img/shot-4.webp" width="440" height="275" loading="lazy" alt="Tablet models screen listing Qwen3 models with sizes and which ones fit the device"><figcaption>Pick a model that fits</figcaption></figure>
+      <figure role="listitem" class="t"><img src="img/shot-5.webp" width="440" height="275" loading="lazy" alt="Tablet chat in the dark Midnight theme"><figcaption>Midnight, one of five themes</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="alt">
+  <div class="wrap">
+    <h2>Private by design</h2>
+    <ul class="ticks">
+      <li>No account, no ads, no in-app purchases, no analytics of our own. The app contains no advertising, analytics or crash-reporting library.</li>
+      <li>Chats, skills and notes stay on your device and are excluded from Android backup. Uninstalling the app removes them.</li>
+      <li>The internet is used only to download the models you choose, from Hugging Face.</li>
+      <li>Voice input uses your device's speech service. If your device cannot recognise speech on the device, the app asks first, because the system recogniser may then send audio to its provider.</li>
+    </ul>
+    <p class="note"><a href="privacy-policy.html">Read the plain-language privacy policy</a></p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions, answered</h2>
+    <details><summary>Does Murmurfold really work offline?</summary><p>Yes, once a model is on your device. The model is downloaded once inside the app (or imported from a file), and after that chatting, voice mode and the built-in tools work without a connection. Voice input works offline only if your device offers on-device speech recognition for your language.</p></details>
+    <details><summary>Which models does it use?</summary><p>Qwen3 models from the Qwen team, in GGUF files converted by Unsloth, under the Apache License 2.0. They are separate downloads from Hugging Face, made inside the app when you choose a model. You can also import your own GGUF file.</p></details>
+    <details><summary>What does my phone need?</summary><p>Android 8.0 or newer and enough free memory and storage for the model you pick. The smallest model is about 400 MB and is recommended from about 2 GB of RAM; larger models need much more. The app marks the models that are too large for your device. Speed depends on your device.</p></details>
+    <details><summary>Are my chats sent anywhere?</summary><p>No. Chats, skills and notes stay on your device and are excluded from Android backup. The app uses the internet only to download the models you choose. Voice input uses your device's speech service; if your device cannot recognise speech on the device, the app asks before it uses the system recogniser, which may send audio to that service's provider.</p></details>
+    <details><summary>Can the answers be wrong?</summary><p>Yes. Answers come from a language model and can be wrong, incomplete or out of date, and small models make more mistakes. Every answer is labelled as AI-generated and has a Report this answer action that opens an email to us.</p></details>
+    <details><summary>Is Murmurfold related to TensorFold or ThinkOffApp?</summary><p>No. Murmurfold is an independent app by Kalmarium Services, written from scratch for Android. It is not affiliated with ThinkOffApp, TensorFold or the makers of the models.</p></details>
+    <p class="related-app">If you like Murmurfold, try <a href="https://intercom.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=related">Lazy Intercom: family intercom for Android</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="more" aria-label="More apps by Kalmarium Services">
+      <h2>More apps by Kalmarium Services</h2>
+      <ul>
+        <li><a href="https://apps.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer">All Kalmarium apps</a></li>
+        <li><a href="https://knowdrop.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Knowdrop: daily trivia quiz</a></li>
+        <li><a href="https://mahjong365.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Mahjong365: mahjong solitaire with large tiles</a></li>
+        <li><a href="https://tankageddon.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Tankageddon: offline tank shooter</a></li>
+        <li><a href="https://lingua.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Lingua Pairs: word memory game for languages</a></li>
+        <li><a href="https://bilingua.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Bilingua Reader: bilingual EPUB and PDF reader</a></li>
+        <li><a href="https://prep4cert.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Prep 4 Cert: Microsoft exam practice questions</a></li>
+        <li><a href="https://netcheck.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Ultimate Network Troubleshooter: WiFi analyzer and network tools</a></li>
+        <li><a href="https://crackafold.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Crack A Fold: foldable phone prank</a></li>
+        <li><a href="https://intercom.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer&amp;utm_campaign=sister">Lazy Intercom: family intercom for Android</a></li>
+        <li><a href="https://kalmarium.com/">kalmarium.com</a>: the Kalmarium Services company site</li>
+      </ul>
+    </nav>
+    <p><b>Murmurfold</b> by Kalmarium Services. Contact: <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a></p>
+    <p><a href="privacy-policy.html">Privacy policy</a> | <a href="https://play.google.com/store/apps/details?id=com.kalmarium.murmurfold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter" rel="noopener">Google Play</a></p>
+    <p>AI transparency: the illustrations on this site, in the app and in the store listing were generated with an AI image model (Azure gpt-image). Chat answers in the app are generated by a language model running on your device and are labelled as AI-generated.</p>
+    <p>Qwen is a model family by the Qwen team, Alibaba Cloud. Hugging Face, llama.cpp, Android and Google Play belong to their owners and are named only to say what the app uses. Google Play is a trademark of Google LLC.</p>
+    <p>&copy; 2026 Kalmarium Services B.V., the Netherlands.</p>
+  </div>
+</footer>
+</body>
+</html>

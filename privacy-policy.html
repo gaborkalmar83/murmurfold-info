@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmurfold Privacy Policy: offline AI chat for Android</title>
+<meta name="description" content="How Murmurfold handles your data: chats stay on your device, models come from Hugging Face, voice uses your device's speech service. No account, no ads.">
+<link rel="canonical" href="https://murmurfold.kalmarium.com/privacy-policy.html">
+<meta name="theme-color" content="#0E4F57">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Murmurfold Privacy Policy">
+<meta property="og:description" content="Chats stay on your device. No account, no ads, no advertising or analytics library in the app.">
+<meta property="og:url" content="https://murmurfold.kalmarium.com/privacy-policy.html">
+<meta property="og:image" content="https://murmurfold.kalmarium.com/og-image.jpg">
+<style>
+:root{--teal:#0E4F57;--amber:#F2A93B;--cream:#FBF3E6;--ink:#182426;--card:#FFFFFF;--line:#EAD9BF}
+@media (prefers-color-scheme: dark){:root{--cream:#11201F;--ink:#ECE4D6;--card:#1C302F;--line:#2C4442}a{color:#F5C26B}h2{color:#F5C26B !important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--teal);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+header{background:var(--teal);color:#FBF3E6}
+header .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+header a{color:#FBF3E6;text-decoration:none;font-weight:700}
+header a.byline{font-weight:600;font-size:.88rem;opacity:.92}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+main{padding:28px 0 40px}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 8px}
+h2{color:var(--teal);font-size:1.3rem;margin:32px 0 8px}
+h3{font-size:1.05rem;margin:20px 0 6px}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.tablewrap{overflow-x:auto}
+.meta{opacity:.85}
+footer{background:#182426;color:#FBF3E6;padding:24px 0;font-size:.92rem}
+footer a{color:#F5C26B}
+</style>
+<script defer src="https://overwatch.kalmarium.com/h.js" data-app="murmurfold"></script>
+</head>
+<body>
+<header><div class="wrap"><a href="/">Murmurfold</a><a class="byline" href="https://apps.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=byline">By Kalmarium Services</a></div></header>
+<main><div class="wrap">
+<h1>Murmurfold Privacy Policy</h1>
+<p class="meta">Last updated: 11 December 2026. Applies to Murmurfold for Android, version 0.1.0 and later.</p>
+<p><b>Who we are.</b> Murmurfold is published by Kalmarium Services B.V., the Netherlands ("we"). Contact: <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a>.</p>
+
+<h2>1. Summary</h2>
+<p>Murmurfold has no accounts, no ads, no in-app purchases and no analytics of our own; it contains no advertising, analytics or crash-reporting library. The language model runs on your device, so your chats are processed and stored on your device and are never sent to us. The app uses the internet only to download the model files you choose from Hugging Face. Voice input is handled by your device's speech recognition service.</p>
+
+<h2>2. Data that stays on your device</h2>
+<p>Your conversations, voice transcripts, the skills you write, notes made by the notes tool, timers, settings and downloaded models are stored only in the app's storage on your device. Chats, notes and skills are excluded from Android cloud backup and device transfer; only settings may be included in your own Android backup. Uninstalling the app removes everything it stored. You can delete single conversations and models inside the app at any time.</p>
+<p>If the app crashes, the crash details are kept on your device. They are sent only if you choose to email them to us from the app, and you see the email before you send it.</p>
+
+<h2>3. Data that leaves your device</h2>
+<h3>Model downloads (Hugging Face)</h3>
+<p>When you download a model, the app requests the file from huggingface.co and its download network. Like any web request, this reveals your IP address and the file requested to Hugging Face. Downloads use HTTPS. Nothing about your chats is sent. You can avoid this entirely by importing a model file instead. Hugging Face's privacy policy: <a href="https://huggingface.co/privacy" rel="noopener">huggingface.co/privacy</a>.</p>
+<h3>Voice input (your device's speech service)</h3>
+<p>When you use the microphone, the app asks Android's speech recognition service to turn your speech into text. On Android 12 and newer, Murmurfold uses on-device recognition when your device offers it. If it does not, the app asks you once before it uses the system recogniser, which may send the audio to its provider (for example Google) under that provider's terms. The app itself never records, stores or uploads audio. Typing always works without the microphone.</p>
+<h3>Spoken answers</h3>
+<p>Answers are read aloud by your device's text-to-speech engine, which you choose in Android's settings.</p>
+<h3>Reports and emails</h3>
+<p>"Report this answer" and crash reports open your own email app with the text filled in. Nothing is sent unless you send that email yourself. We use what you send only to answer you and to improve the app.</p>
+
+<h2>4. AI transparency</h2>
+<p>Chat and voice answers are generated by a language model (Qwen3, by the Qwen team, Alibaba Cloud, in files converted by Unsloth, under the Apache License 2.0) running on your device through llama.cpp. No text or audio is sent to an AI provider. Answers are labelled "AI-generated, may be wrong" in the app. They can be wrong, incomplete, out of date or inappropriate; do not rely on them for medical, legal, financial or safety decisions. Use "Report this answer" on any answer to tell us about a wrong or harmful answer.</p>
+
+<h2>5. Permissions</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Internet</td><td>Download the models you choose. Nothing else.</td></tr>
+<tr><td>Network state</td><td>Check for a connection (and whether it is metered) before and during a download.</td></tr>
+<tr><td>Microphone</td><td>Voice input and hands-free voice mode. Asked the first time you tap the microphone.</td></tr>
+<tr><td>Notifications</td><td>Download progress and timer alerts. Asked when the first download or timer starts (Android 13 and newer).</td></tr>
+<tr><td>Foreground service (data sync), user-initiated jobs</td><td>Keep a long model download running while you use other apps, with a visible notification.</td></tr>
+<tr><td>Wake lock</td><td>Keep the device from sleeping in the middle of a model download.</td></tr>
+</tbody>
+</table></div>
+
+<h2>6. Children</h2>
+<p>Murmurfold is not directed at children under 16 and we do not knowingly collect data from anyone.</p>
+
+<h2>7. Your rights and deleting data</h2>
+<p>We hold no personal data about you on any server. Everything the app stores is on your device; delete it in the app or by uninstalling. If you email us, we keep that email only as long as needed to answer and delete it on request. Under the GDPR you may ask us about access, correction or deletion at <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a>.</p>
+
+<h2>8. Website visits</h2>
+<p>This website counts page views with a cookie-free script that stores nothing on your device and sends only the page address, the referring website and the country (derived from your network address, which is not kept). It is switched off if your browser sends Do Not Track.</p>
+
+<h2>9. Changes</h2>
+<p>We update this page when the app changes what it does with data. The date at the top shows the latest version. This is the first version.</p>
+</div></main>
+<footer><div class="wrap">
+<p><a href="/">Murmurfold</a> by Kalmarium Services. Contact: <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a> | <a href="https://apps.kalmarium.com/?utm_source=murmurfold&amp;utm_medium=footer">All Kalmarium apps</a></p>
+<p>&copy; 2026 Kalmarium Services B.V., the Netherlands.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Shell scripts and the Gradle wrapper must keep LF line endings even with core.autocrlf=true
+# (this PC): a CRLF tools_release.sh or gradlew fails under Git Bash and on the CI runner.
+*.sh text eol=lf
+gradlew text eol=lf
