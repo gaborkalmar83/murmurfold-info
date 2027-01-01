@@ -14,7 +14,7 @@ SHOTS = Path("C:/dev/murmurfold-shots")
 IMG = HERE / "img"
 IMG.mkdir(exist_ok=True)
 
-icon = Image.open(APP / "store/icon-2027/icon-1024.png").convert("RGB")
+icon = Image.open(APP / "art/raw/icon_base.png").convert("RGB")
 icon.resize((192, 192), Image.LANCZOS).save(IMG / "icon-192.png", optimize=True)
 icon.resize((512, 512), Image.LANCZOS).save(IMG / "icon-512.webp", quality=85)
 Image.open(APP / "art/raw/feature_bg.png").convert("RGB").resize((1200, 800), Image.LANCZOS).save(IMG / "hero.webp", quality=78, method=6)
